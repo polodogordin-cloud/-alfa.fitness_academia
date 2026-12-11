@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08090d" />
+  <meta name="description" content="Conheça a Alfa Fitness and Performance. Veja a Alfa em movimento e converse com nossa equipe sobre os planos." />
+  <title>Alfa Fitness and Performance | Treine com propósito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    // A tela existe apenas com JavaScript e possui limite de tempo para não prender o visitante.
+    document.documentElement.classList.add('is-loading');
+    (function () {
+      var start = Date.now();
+      var done = false;
+      function unlock() {
+        if (done) return;
+        done = true;
+        document.documentElement.classList.remove('is-loading');
+        document.querySelectorAll('.skip-link, header, main, footer').forEach(function (el) { el.inert = false; });
+      }
+      document.addEventListener('DOMContentLoaded', function () {
+        if (done) return;
+        document.querySelectorAll('.skip-link, header, main, footer').forEach(function (el) { el.inert = true; });
+      });
+      window.addEventListener('load', function () {
+        window.setTimeout(unlock, Math.max(0, 700 - (Date.now() - start)));
+      });
+      window.setTimeout(unlock, 5000);
+    })();
+  </script>
+  <link rel="stylesheet" href="estilo-ilustrado.css?v=12" />
+  <script src="script.js?v=6" defer></script>
+</head>
+<body>
+  <div class="loading-screen" role="status" aria-live="polite">
+    <div class="loading-content">
+      <img src="assets/alfa-logo.png" alt="Alfa Fitness and Performance" width="130" height="130" />
+      <div class="loading-spinner" aria-hidden="true"></div>
+      <p>PREPARANDO SUA EXPERIÊNCIA</p>
+      <span>Carregando...</span>
+    </div>
+  </div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header" id="inicio">
+    <div class="nav-wrap container">
+      <a class="brand" href="#inicio" aria-label="Alfa Fitness and Performance, início"><img src="assets/alfa-logo.png" alt="Logo Alfa Fitness and Performance" /><span>ALFA <b>FITNESS</b><small>AND PERFORMANCE</small></span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Abrir menu"><span></span><span></span></button>
+      <nav id="navigation" class="navigation" aria-label="Navegação principal">
+        <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#treinos">Treinos</a><a href="#planos">Planos</a><a href="#contato">Contato</a>
+        <a class="button button-small" href="#planos">Conheça nossos planos <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="eyebrow"><span></span> SUA JORNADA COMEÇA AQUI</div>
+          <h1 id="hero-title">TREINE COM<br>PROPÓSITO<span class="blue">.</span><br><em>EVOLUA NO<br>SEU RITMO.</em></h1>
+          <p>Conheça a Alfa Fitness and Performance, veja os planos e converse com a equipe para encontrar uma opção para a sua rotina.</p>
+          <div class="actions"><a class="button" href="#planos">VER PLANOS <span>↗</span></a><a class="button button-outline" href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">FALAR COM A ALFA <span>↗</span></a></div>
+        </div>
+        <figure class="hero-visual"><div class="hero-image"><img src="assets/hero-ilustracao.jpg" alt="Ilustração de pessoas treinando em uma academia" /></div><figcaption><span>ALFA FITNESS AND PERFORMANCE</span><span>IMAGEM ILUSTRATIVA</span></figcaption></figure>
+        <div class="hero-bottom"><span>MAIS QUE TREINAR. <strong>É SER ALFA.</strong></span><a href="#sobre">ROLE PARA DESCOBRIR <b>↓</b></a></div>
+      </div>
+    </section>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-window" aria-hidden="true"><div class="ticker-track"><span class="ticker-group"><span>PROPÓSITO</span><i>✦</i><span>MOVIMENTO</span><i>✦</i><span>EVOLUÇÃO</span><i>✦</i><span>ATITUDE</span><i>✦</i><span>PROPÓSITO</span><i>✦</i><span>MOVIMENTO</span><i>✦</i><span>EVOLUÇÃO</span><i>✦</i><span>ATITUDE</span><i>✦</i></span><span class="ticker-group"><span>PROPÓSITO</span><i>✦</i><span>MOVIMENTO</span><i>✦</i><span>EVOLUÇÃO</span><i>✦</i><span>ATITUDE</span><i>✦</i><span>PROPÓSITO</span><i>✦</i><span>MOVIMENTO</span><i>✦</i><span>EVOLUÇÃO</span><i>✦</i><span>ATITUDE</span><i>✦</i></span></div></div>
+    </div>
+
+    <section class="about section" id="sobre">
+      <div class="container about-grid">
+        <div class="section-index"><span>01 / SOBRE A ALFA</span><span class="index-line"></span></div>
+        <div><div class="eyebrow"><span></span> PRAZER, SOMOS A ALFA</div><h2>O SEU PRÓXIMO<br>PASSO COMEÇA <em>AQUI.</em></h2></div>
+        <div class="about-copy"><p>Acreditamos na força do movimento e nos hábitos que construímos todos os dias. Seja qual for o seu ponto de partida, o importante é começar.</p><p>Venha conhecer a Alfa Fitness and Performance e encontrar seu ritmo com a gente.</p><a class="text-link" href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">CONHEÇA A ALFA <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="movement section" id="treinos">
+      <div class="container">
+        <div class="section-top"><div><div class="eyebrow"><span></span> VEM SENTIR A ENERGIA</div><h2>VEJA A ALFA<br>EM <em>MOVIMENTO.</em></h2></div><div class="section-intro"><p>Um pouco da energia, dos treinos e dos momentos que fazem parte do Time Alfa.</p><a class="text-link" href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">ACOMPANHE NO INSTAGRAM <span>↗</span></a></div></div>
+        <div class="reel-grid">
+          <a class="reel reel-one" href="https://www.instagram.com/p/Dc7RjgNuCxH/" target="_blank" rel="noopener noreferrer"><div class="reel-art"><img src="assets/treino-ilustrado.jpg" alt="" loading="lazy"><span class="art-word" aria-hidden="true">ALFA</span><span class="play" aria-hidden="true">▶</span><span class="image-label">IMAGEM ILUSTRATIVA</span></div><div class="reel-info"><div><small>REEL NO INSTAGRAM</small><h3>NO RITMO DO TREINO</h3></div><span class="circle-arrow">↗</span></div></a>
+          <a class="reel reel-two" href="https://www.instagram.com/p/DcWHu0HuHkS/" target="_blank" rel="noopener noreferrer"><div class="reel-art"><img src="assets/movimento-ilustrado.jpg" alt="" loading="lazy"><span class="art-word" aria-hidden="true">TIME</span><span class="play" aria-hidden="true">▶</span><span class="image-label">IMAGEM ILUSTRATIVA</span></div><div class="reel-info"><div><small>REEL NO INSTAGRAM</small><h3>TIME ALFA EM AÇÃO</h3></div><span class="circle-arrow">↗</span></div></a>
+          <a class="reel reel-three" href="https://www.instagram.com/p/DcD9I5bO7-y/" target="_blank" rel="noopener noreferrer"><div class="reel-art"><img src="assets/espaco-ilustrado.jpg" alt="" loading="lazy"><span class="art-word" aria-hidden="true">VEM</span><span class="play" aria-hidden="true">▶</span><span class="image-label">IMAGEM ILUSTRATIVA</span></div><div class="reel-info"><div><small>REEL NO INSTAGRAM</small><h3>VEM SER ALFA</h3></div><span class="circle-arrow">↗</span></div></a>
+        </div>
+        <p class="caption">Capas ilustrativas. Toque nos cartões para assistir aos Reels reais no Instagram oficial.</p>
+      </div>
+    </section>
+
+    <section class="plans section" id="planos">
+      <div class="container"><div class="plans-heading"><div class="eyebrow"><span></span> ENCONTRE O SEU RITMO</div><h2>O PRIMEIRO PASSO<br>É <em>SEU.</em></h2><p>Conheça nossos planos e converse com a equipe para encontrar a opção ideal para sua rotina.</p></div>
+        <div class="plan-grid">
+          <!-- Valores informados no material fornecido; atualize aqui quando necessário. -->
+          <article class="plan-card"><span class="plan-number">01 / PLANO</span><div class="plan-icon" aria-hidden="true">↗</div><h3>MENSAL</h3><p class="plan-price">R$ 70,00</p><div class="plan-divider"></div><p class="plan-detail">Consulte a equipe sobre detalhes e condições.</p><a class="plan-link" href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">TENHO INTERESSE <span aria-hidden="true">↗</span></a></article>
+          <article class="plan-card featured"><span class="plan-number">02 / PLANO</span><div class="plan-icon" aria-hidden="true">✳</div><h3>TRIMESTRAL</h3><p class="plan-price">R$ 195,00</p><div class="plan-divider"></div><p class="plan-detail">Consulte a equipe sobre detalhes e condições.</p><a class="plan-link" href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">TENHO INTERESSE <span aria-hidden="true">↗</span></a></article>
+          <article class="plan-card"><span class="plan-number">03 / PLANO</span><div class="plan-icon" aria-hidden="true">↗</div><h3>SEMESTRAL</h3><p class="plan-price">R$ 380,00</p><div class="plan-divider"></div><p class="plan-detail">Consulte a equipe sobre detalhes e condições.</p><a class="plan-link" href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">TENHO INTERESSE <span aria-hidden="true">↗</span></a></article>
+          <article class="plan-card"><span class="plan-number">04 / PLANO</span><div class="plan-icon" aria-hidden="true">↗</div><h3>ANUAL</h3><p class="plan-price">R$ 740,00</p><div class="plan-divider"></div><p class="plan-detail">Consulte a equipe sobre detalhes e condições.</p><a class="plan-link" href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">TENHO INTERESSE <span aria-hidden="true">↗</span></a></article>
+        </div><p class="caption plans-caption">Valores conforme material fornecido. Consulte a equipe para verificar condições e informações atualizadas.</p>
+      </div>
+    </section>
+
+    <section class="gallery section" id="galeria"><div class="container"><div class="section-top"><div><div class="eyebrow"><span></span> NOSSA GALERIA</div><h2>ISSO É <em>SER ALFA.</em></h2></div><div class="section-intro"><p>Movimento, energia e vontade de ir além. Conheça mais da Alfa no nosso Instagram oficial.</p><a class="text-link" href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">VER PERFIL OFICIAL <span>↗</span></a></div></div>
+      <!-- Troque os arquivos em assets ou os caminhos src abaixo para substituir as imagens. -->
+      <div class="gallery-grid">
+        <figure class="gallery-photo gallery-large"><img src="assets/treino-ilustrado.jpg" alt="Ilustração de uma pessoa treinando com halteres" loading="lazy"><figcaption>IMAGEM ILUSTRATIVA</figcaption></figure>
+        <figure class="gallery-photo"><img src="assets/espaco-ilustrado.jpg" alt="Ilustração de um espaço de academia" loading="lazy"><figcaption>IMAGEM ILUSTRATIVA</figcaption></figure>
+        <figure class="gallery-photo"><img src="assets/movimento-ilustrado.jpg" alt="Ilustração de pessoas treinando em grupo" loading="lazy"><figcaption>IMAGEM ILUSTRATIVA</figcaption></figure>
+      </div><p class="caption">Imagens ilustrativas: não representam as instalações ou os alunos da Alfa.</p>
+    </div></section>
+
+    <section class="faq section"><div class="container faq-grid"><div><div class="eyebrow"><span></span> TIRE SUAS DÚVIDAS</div><h2>PERGUNTAS<br><em>FREQUENTES.</em></h2><p>Precisa de mais alguma informação? A equipe Alfa está à disposição.</p><a class="text-link" href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">FALE COM A GENTE <span>↗</span></a></div><div class="faq-list"><details><summary>Quais planos estão disponíveis?<span>+</span></summary><p>A Alfa apresenta planos mensal, trimestral, semestral e anual. Entre em contato com a equipe para consultar as informações atualizadas.</p></details><details><summary>Como faço para conhecer a academia?<span>+</span></summary><p>Entre em contato com a equipe para consultar as informações atualizadas.</p></details><details><summary>Quais são os horários de funcionamento?<span>+</span></summary><p>Entre em contato com a equipe para consultar as informações atualizadas.</p></details><details><summary>Como faço minha matrícula?<span>+</span></summary><p>Entre em contato com a equipe para consultar as informações atualizadas.</p></details></div></div></section>
+
+    <section class="contact" id="contato"><div class="container contact-inner"><div><div class="eyebrow light"><span></span> VAMOS JUNTOS?</div><h2>PRONTO PARA<br>CONHECER A <em>ALFA?</em></h2><p>Seu próximo passo pode começar com uma conversa.</p><a class="button button-white" href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">FALAR COM A EQUIPE <span>↗</span></a></div><div class="contact-mark" aria-hidden="true">A<span>.</span></div></div></section>
+  </main>
+  <footer><div class="container"><div class="footer-main"><a class="brand footer-brand" href="#inicio"><img src="assets/alfa-logo.png" alt="Logo Alfa Fitness and Performance" /><span>ALFA <b>FITNESS</b><small>AND PERFORMANCE</small></span></a><p>Treine com propósito.<br>Evolua no seu ritmo.</p><div class="footer-nav"><strong>EXPLORE</strong><a href="#sobre">Sobre</a><a href="#treinos">Treinos</a><a href="#planos">Planos</a><a href="#contato">Contato</a></div><div class="footer-nav"><strong>ACOMPANHE</strong><a href="https://www.instagram.com/alfa.fitness_academia/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></div><div class="footer-bottom"><span>© 2026 ALFA FITNESS AND PERFORMANCE</span><a href="#inicio">VOLTAR AO TOPO ↑</a></div></div></footer>
+</body>
+</html>
